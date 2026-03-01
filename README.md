@@ -43,6 +43,14 @@
 
     โปรเจคนี้สามารถนำ matplotlib มาใช้สำหรับการดูความสัมพันธ์ระหว่างตัวแปร x และ ตัวแปร y ในรูปแบบกราฟ
 
+## 4. ที่มาของชุดข้อมูล
+
+    4.1 เว็บไซต์ด้านสถิติประเทศเกาหลีใต้ 
+            https://kosis.kr/eng/
+    
+    4.2 เว็บไซต์ด้านสถิติประเทศสวีเดน 
+            https://www.scb.se/en/
+
 ![project_gui3](https://github.com/kunanonsurasorn/The_Basic_statistics_calculation/blob/main/project_gui3.jpg)
 
 ![project_gui4](https://github.com/kunanonsurasorn/The_Basic_statistics_calculation/blob/main/project_gui4.jpg)
