@@ -185,22 +185,22 @@ main_window = tk.Tk()
 main_window.geometry("900x400")
 main_window.title("Statistics Analysis")
 
-title_label = tk.Label(main_window,text="Statistics Analysis",font=("Segoe UI",20),anchor="center")
+title_label = tk.Label(main_window,text="Statistics Analysis",anchor="center")
 title_label.grid(row=0,column=0,columnspan=10,padx=5,pady=5)
 
-upload_file_label = tk.Label(main_window,text="Upload File",font=("Segoe UI",15))
+upload_file_label = tk.Label(main_window,text="Upload File")
 upload_file_label.grid(row=1,column=0,padx=5,pady=5)
 
-import_file_button = tk.Button(main_window,text = "Search File",font=("Segoe UI",10),command=file_import)
+import_file_button = tk.Button(main_window,text = "Search File",command=file_import)
 import_file_button.grid(row=2,column=0,padx=5,pady=5)
 
-upload_file_path_label = tk.Label(main_window,text="File Path",font=("Segoe UI",10))
+upload_file_path_label = tk.Label(main_window,text="File Path")
 upload_file_path_label.grid(row=2,column=1,columnspan=8,padx=5,pady=5)
 
-upload_file_button = tk.Button(main_window,text = "Upload",font=("Segoe UI",10),command=file_upload,state="disabled")
+upload_file_button = tk.Button(main_window,text = "Upload",command=file_upload,state="disabled")
 upload_file_button.grid(row=2,column=9,padx=5,pady=5)
 
-select_columns_label = tk.Label(main_window,text = "Column",font=("Segoe UI",15))
+select_columns_label = tk.Label(main_window,text = "Column")
 select_columns_label.grid(row=3,column=0,padx=5,pady=5)
 
 option_y_axis = tk.StringVar(main_window)
@@ -210,84 +210,84 @@ option_y_axis.set("Select Column")
 yaxis_columns_option_menu = tk.OptionMenu(main_window,option_y_axis,*y_columns)
 yaxis_columns_option_menu.grid(row=3,column=1,padx=5,pady=5)
 
-statistics_label = tk.Label(main_window,text = "Statistics",font=("Segoe UI",15))
+statistics_label = tk.Label(main_window,text = "Statistics")
 statistics_label.grid(row=4,column=0,padx=5,pady=5)
 
-statistics_calculation_button = tk.Button(main_window,text = "Calculation",font=("Segoe UI",10),command=file_calculation,state="disabled")
+statistics_calculation_button = tk.Button(main_window,text = "Calculation",command=file_calculation,state="disabled")
 statistics_calculation_button.grid(row=4,column=1,padx=5,pady=5)
 
 #Min 
-min_label = tk.Label(main_window,text = "Min :",font=("Segoe UI",10))
+min_label = tk.Label(main_window,text = "Min :")
 min_label.grid(row=5,column=0,padx=5,pady=5)
 
-min_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+min_output = tk.Label(main_window,text = "-")
 min_output.grid(row=5,column=1,padx=10,pady=10)
 
 #Median
-median_label = tk.Label(main_window,text = "Median :",font=("Segoe UI",10))
+median_label = tk.Label(main_window,text = "Median :")
 median_label.grid(row=5,column=2,padx=5,pady=5)
 
-median_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+median_output = tk.Label(main_window,text = "-")
 median_output.grid(row=5,column=3,padx=10,pady=10)
 
 #Mean
-mean_label = tk.Label(main_window,text = "Mean :",font=("Segoe UI",10))
+mean_label = tk.Label(main_window,text = "Mean :")
 mean_label.grid(row=5,column=4,padx=5,pady=5)
 
-mean_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+mean_output = tk.Label(main_window,text = "-")
 mean_output.grid(row=5,column=5,padx=10,pady=10)
 
 #Max
-max_label = tk.Label(main_window,text = "Max :",font=("Segoe UI",10))
+max_label = tk.Label(main_window,text = "Max :")
 max_label.grid(row=5,column=6,padx=5,pady=5)
 
-max_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+max_output = tk.Label(main_window,text = "-")
 max_output.grid(row=5,column=7,padx=10,pady=10)
 
 #Range
-range_max_min_label = tk.Label(main_window,text = "Range :",font=("Segoe UI",10))
+range_max_min_label = tk.Label(main_window,text = "Range :")
 range_max_min_label.grid(row=5,column=8,padx=5,pady=5)
 
-range_max_min_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+range_max_min_output = tk.Label(main_window,text = "-")
 range_max_min_output.grid(row=5,column=9,padx=10,pady=10)
 
 #Standard Deviation
-standard_deviation_label = tk.Label(main_window,text = "Standard Deviation :",font=("Segoe UI",10))
+standard_deviation_label = tk.Label(main_window,text = "Standard Deviation :")
 standard_deviation_label.grid(row=6,column=0,padx=5,pady=5)
 
-standard_deviation_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+standard_deviation_output = tk.Label(main_window,text = "-")
 standard_deviation_output.grid(row=6,column=1,padx=10,pady=10)
 
 #Quartile 1 
 
-quartile_1_label = tk.Label(main_window,text = "Quartile 1  :",font=("Segoe UI",10))
+quartile_1_label = tk.Label(main_window,text = "Quartile 1  :")
 quartile_1_label.grid(row=6,column=2,padx=5,pady=5)
 
-quartile_1_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+quartile_1_output = tk.Label(main_window,text = "-")
 quartile_1_output.grid(row=6,column=3,padx=10,pady=10)
 
 #Quartile 2 
 
-quartile_2_label = tk.Label(main_window,text = "Quartile 2  :",font=("Segoe UI",10))
+quartile_2_label = tk.Label(main_window,text = "Quartile 2  :")
 quartile_2_label.grid(row=6,column=4,padx=5,pady=5)
 
-quartile_2_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+quartile_2_output = tk.Label(main_window,text = "-")
 quartile_2_output.grid(row=6,column=5,padx=10,pady=10)
 
 #Quartile 3 
 
-quartile_3_label = tk.Label(main_window,text = "Quartile 3  :",font=("Segoe UI",10))
+quartile_3_label = tk.Label(main_window,text = "Quartile 3  :")
 quartile_3_label.grid(row=6,column=6,padx=5,pady=5)
 
-quartile_3_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+quartile_3_output = tk.Label(main_window,text = "-")
 quartile_3_output.grid(row=6,column=7,padx=10,pady=10)
 
 #Amount
 
-amount_label = tk.Label(main_window,text = "Amount  :",font=("Segoe UI",10))
+amount_label = tk.Label(main_window,text = "Amount  :")
 amount_label.grid(row=6,column=8,padx=5,pady=5)
 
-amount_output = tk.Label(main_window,text = "-",font=("Segoe UI",10))
+amount_output = tk.Label(main_window,text = "-")
 amount_output.grid(row=6,column=9,padx=10,pady=10)
 
 #Saving File
@@ -298,12 +298,12 @@ saving_file_label.grid(row = 7, column = 0,padx=5,pady=5)
 filename_input_box = (tk.Entry(main_window))
 filename_input_box.grid(row = 8, column = 0,padx=5,pady=5)
 
-save_button = tk.Button(main_window,text = "Save",font=("Segoe UI",10),command=saving_file_statistics,state="disabled")
+save_button = tk.Button(main_window,text = "Save",command=saving_file_statistics,state="disabled")
 save_button.grid(row=8,column=1,padx=5,pady=5)
 
 #Reset
 
-reset_button = tk.Button(main_window,text = "Reset",font=("Segoe UI",10),command=reset_process,state="disabled")
+reset_button = tk.Button(main_window,text = "Reset",command=reset_process,state="disabled")
 reset_button.grid(row=8,column=2,padx=5,pady=5)
 
 main_window.mainloop()
