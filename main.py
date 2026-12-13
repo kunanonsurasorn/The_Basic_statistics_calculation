@@ -182,7 +182,7 @@ def reset_process():
 #Graphical User Interface
 
 main_window = tk.Tk()
-main_window.geometry("900x400")
+main_window.geometry("900x350")
 main_window.title("Statistics Analysis")
 
 title_label = tk.Label(main_window,text="Statistics Analysis",anchor="center")
