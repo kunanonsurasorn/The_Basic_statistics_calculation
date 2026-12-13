@@ -1,9 +1,12 @@
 # The_Basic_statistics_calculation
+
+![BSC2_picture1.jpg](https://github.com/kunanonsurasorn/The_Basic_statistics_calculation/blob/main/BSC2_picture1.jpg)
+
 1. โปรเจกต์นี้เป็นโปรเจกต์จัดทำขึ้นเพื่อขอใบประกาศนียบัตรคอร์สเรียน Complete Python3 Programming ของ borntoDev เป็นการพัฒนาโปรแกรมการคำนวณทางสถิติเบื้องต้นสำหรับชุดข้อมูลในรูปแบบ CSV ที่มีช้อมูลเป็นจำนวนมาก
 2. โปรแกรมนี้จะช่วยให้ผู้ใช้สามารถทราบข้อมูลทางสถิติเบื้องต้นของข้อมูลที่ผู้ใช้สนในใจเช่น ค่าต่ำสุด ค่ามัธยฐาน ค่าเฉลี่ย ค่าสูงสุด พิสัย ค่าเบี่ยงเบนมาตรฐาน ค่าควอร์ไทล์ และ จำนวนข้อมูลในแต่ละคอลัมน์โดยไม่ต้องคำนวณค่าทางสถิติด้วยมืออีกต่อไป
 3. ผลงานนี้ได้รับการเผยแพร่ในเดือนกุมภาพันธ์ 2026 จนกระทั่งในเดือนธันวาคม 2026 มีการปรับปรุงรายละเอียดบางส่วนของโปรเจกต์เพื่อให้ผู้ที่เข้ามารับชมมีความเข้าใจในผลงานได้ง่ายและเห็นภาพชัดเจนขึ้น
 
-![BSSW04.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW04.jpg)
+![BSC2_picture2.jpg](https://github.com/kunanonsurasorn/The_Basic_statistics_calculation/blob/main/BSC2_picture2.jpg)
 
 ## 1. Library ที่ใช้ในการพัฒนา
 
